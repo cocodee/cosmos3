@@ -12,6 +12,11 @@ __pycache__/
 *.swp
 *.swo
 
+*.mp4
+*.png
 # OS
 .DS_Store
 Thumbs.db
+
+code/
+test_results/
